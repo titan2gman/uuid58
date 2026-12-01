@@ -14,5 +14,6 @@
  * const char = UUID58_ALPHABET[9]; // "A"
  * ```
  */
+
 export const UUID58_ALPHABET: string =
   "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
