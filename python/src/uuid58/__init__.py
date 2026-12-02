@@ -16,6 +16,8 @@ import enum
 import uuid as _uuid
 from typing import Final
 
+
+
 __all__ = [
     "ALPHABET",
     "MAX_UUID58",
