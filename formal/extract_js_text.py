@@ -1,5 +1,7 @@
 """Translate the UUID text parser's ranges and the formatter's byte writes from TypeScript."""
 
+
+
 from pathlib import Path
 import re
 import sys
