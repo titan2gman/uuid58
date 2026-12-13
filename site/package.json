@@ -10,16 +10,16 @@
     "check": "vp check"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.0",
-    "solid-js": "^2.0.0"
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
-    "@types/node": "^26.6.6",
-    "marked": "^18.2.0",
-    "shiki": "^4.6.0",
+    "@types/node": "^26.6.12",
+    "marked": "^18.4.1",
+    "shiki": "^4.6.1",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
-    "vite-plus": "^1.6.0"
+    "vite-plus": "^1.10.0"
   },
   "packageManager": "pnpm@10.34.5"
 }
